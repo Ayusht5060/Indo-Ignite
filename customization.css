@@ -1,0 +1,172 @@
+
+.customization-page {
+  background: #f7f9fc;
+  min-height: 100vh;
+}
+
+.custom-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 24px;
+}
+
+.custom-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 35px;
+}
+
+.custom-intro h2 {
+  color: #142b40;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.custom-intro p {
+  max-width: 700px;
+  color: #68788a;
+  line-height: 1.7;
+}
+
+.custom-icon {
+  padding: 20px;
+  color: #147d75;
+  background: #e2f3f1;
+  border-radius: 16px;
+}
+
+.custom-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.custom-info,
+.custom-form {
+  background: white;
+  padding: 30px;
+  border: 1px solid #e5eaf0;
+  border-radius: 15px;
+}
+
+.custom-info h3,
+.custom-form h3 {
+  color: #142b40;
+  margin-bottom: 22px;
+}
+
+.custom-info h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.custom-option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0;
+  border-bottom: 1px solid #edf0f4;
+  color: #45576a;
+}
+
+.custom-option svg {
+  color: #147d75;
+}
+
+.custom-note {
+  background: #edf6f5;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 25px;
+  color: #245e59;
+}
+
+.custom-note p {
+  margin-top: 8px;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.custom-form > p {
+  color: #68788a;
+  margin: -12px 0 22px;
+}
+
+.custom-form > label {
+  display: block;
+  color: #34485b;
+  font-size: 14px;
+  font-weight: 600;
+  margin: 18px 0 8px;
+}
+
+.custom-form input:not([type="checkbox"]),
+.custom-form textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce3eb;
+  border-radius: 7px;
+  outline: none;
+  font: inherit;
+}
+
+.custom-form input:focus,
+.custom-form textarea:focus {
+  border-color: #147d75;
+}
+
+.sensor-checkboxes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.sensor-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #526477;
+}
+
+.custom-form textarea {
+  resize: vertical;
+}
+
+.custom-form button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px;
+  margin-top: 22px;
+  color: white;
+  background: #142b40;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.custom-form button:hover {
+  background: #147d75;
+}
+
+@media (max-width: 750px) {
+  .custom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-intro {
+    align-items: flex-start;
+  }
+
+  .sensor-checkboxes {
+    grid-template-columns: 1fr;
+  }
+}

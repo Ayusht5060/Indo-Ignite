@@ -1,0 +1,152 @@
+
+.courses-page {
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+.courses-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 65px 24px;
+}
+
+.courses-intro {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.section-label {
+  color: #147d75;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.courses-intro h2 {
+  font-size: 30px;
+  color: #142b40;
+  margin: 10px 0;
+}
+
+.courses-intro p {
+  color: #68788a;
+}
+
+.academy-icon,
+.course-card-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e2f3f1;
+  color: #147d75;
+  border-radius: 14px;
+  padding: 15px;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.course-card {
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 5px 20px rgba(20, 43, 64, 0.04);
+}
+
+.course-level {
+  display: inline-block;
+  margin: 20px 0 10px;
+  color: #147d75;
+  background: #e8f5f2;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.course-card h3 {
+  color: #142b40;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.course-card p {
+  color: #68788a;
+  line-height: 1.7;
+  min-height: 55px;
+}
+
+.course-meta {
+  display: flex;
+  gap: 22px;
+  margin: 22px 0;
+  color: #657487;
+  font-size: 13px;
+}
+
+.course-meta span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.course-button {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  padding: 13px;
+  background: #142b40;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.course-button:hover {
+  background: #147d75;
+}
+
+.certificate-notice {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-top: 35px;
+  padding: 25px;
+  border-radius: 14px;
+  background: #eaf3f8;
+  color: #142b40;
+}
+
+.certificate-notice > svg {
+  flex-shrink: 0;
+  color: #147d75;
+}
+
+.certificate-notice p {
+  color: #68788a;
+  margin-top: 6px;
+  line-height: 1.6;
+}
+
+@media (max-width: 700px) {
+  .courses-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .courses-intro {
+    align-items: flex-start;
+  }
+
+  .course-meta {
+    flex-wrap: wrap;
+  }
+}

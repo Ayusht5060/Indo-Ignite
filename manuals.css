@@ -1,0 +1,152 @@
+
+.manuals-page {
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+.manuals-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 24px;
+}
+
+.manuals-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.manuals-heading h2 {
+  color: #142b40;
+  font-size: 30px;
+  margin: 10px 0;
+}
+
+.manuals-heading p {
+  color: #68788a;
+}
+
+.manuals-icon {
+  padding: 18px;
+  border-radius: 14px;
+  background: #e2f3f1;
+  color: #147d75;
+}
+
+.section-label {
+  color: #147d75;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.manuals-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.manual-card {
+  padding: 27px;
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.manual-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(20, 43, 64, 0.07);
+}
+
+.manual-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.manual-file-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  background: #e2f3f1;
+  color: #147d75;
+  border-radius: 12px;
+}
+
+.manual-category {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #147d75;
+  background: #e8f5f2;
+  padding: 7px 10px;
+  border-radius: 20px;
+}
+
+.manual-card h3 {
+  color: #142b40;
+  font-size: 19px;
+  margin: 22px 0 10px;
+}
+
+.manual-card p {
+  color: #68788a;
+  line-height: 1.7;
+  min-height: 55px;
+  font-size: 14px;
+}
+
+.manual-download {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 22px;
+  padding: 11px 14px;
+  background: #142b40;
+  color: white;
+  text-decoration: none;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.manual-download:hover {
+  background: #147d75;
+}
+
+.manuals-note {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-top: 35px;
+  padding: 24px;
+  background: #eaf3f8;
+  color: #142b40;
+  border-radius: 12px;
+}
+
+.manuals-note > svg {
+  flex-shrink: 0;
+  color: #147d75;
+}
+
+.manuals-note p {
+  color: #68788a;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 6px;
+}
+
+@media (max-width: 700px) {
+  .manuals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .manuals-heading {
+    align-items: flex-start;
+  }
+}

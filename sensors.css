@@ -1,0 +1,210 @@
+
+.sensors-page {
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+.sensors-content {
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 24px;
+}
+
+.sensors-intro {
+  max-width: 720px;
+  margin-bottom: 38px;
+}
+
+.section-label {
+  color: #147d75;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.sensors-intro h2 {
+  color: #142b40;
+  font-size: 31px;
+  margin: 12px 0;
+}
+
+.sensors-intro p {
+  color: #68788a;
+  line-height: 1.8;
+}
+
+.sensors-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.sensor-detail-card {
+  padding: 28px;
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 15px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.sensor-detail-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(20, 43, 64, 0.06);
+}
+
+.sensor-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.sensor-detail-icon {
+  width: 58px;
+  height: 58px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 13px;
+}
+
+.sensor-detail-icon.vibration {
+  color: #147d75;
+  background: #e2f3f1;
+}
+
+.sensor-detail-icon.temperature {
+  color: #c45c35;
+  background: #fff0e9;
+}
+
+.sensor-detail-icon.current {
+  color: #a47a18;
+  background: #fff7df;
+}
+
+.sensor-detail-icon.oscillator {
+  color: #5365b1;
+  background: #edf0ff;
+}
+
+.sensor-number {
+  font-size: 28px;
+  font-weight: 800;
+  color: #e1e7ed;
+}
+
+.sensor-category {
+  color: #147d75;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.sensor-detail-card h3 {
+  color: #142b40;
+  font-size: 22px;
+  margin: 9px 0;
+}
+
+.sensor-description {
+  color: #68788a;
+  font-size: 14px;
+  line-height: 1.8;
+  min-height: 100px;
+}
+
+.sensor-parameters {
+  border-top: 1px solid #edf0f4;
+  padding-top: 20px;
+  margin-top: 20px;
+}
+
+.sensor-parameters h4 {
+  color: #142b40;
+  font-size: 14px;
+  margin-bottom: 13px;
+}
+
+.sensor-parameter {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #68788a;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.sensor-parameter svg {
+  color: #147d75;
+}
+
+.sensor-integration {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-top: 45px;
+  padding: 30px;
+  background: #142b40;
+  color: white;
+  border-radius: 15px;
+}
+
+.integration-icon {
+  width: 65px;
+  height: 65px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1e465a;
+  color: #64c7b8;
+  border-radius: 14px;
+}
+
+.sensor-integration h2 {
+  margin: 10px 0;
+  font-size: 24px;
+}
+
+.sensor-integration p {
+  color: #bdcbd6;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.integration-settings {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: #64c7b8;
+}
+
+.sensor-disclaimer {
+  margin-top: 22px;
+  padding: 18px;
+  background: #eaf3f8;
+  color: #536477;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+@media (max-width: 750px) {
+  .sensors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sensor-integration {
+    align-items: flex-start;
+  }
+
+  .integration-settings {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .sensor-integration {
+    flex-direction: column;
+  }
+}

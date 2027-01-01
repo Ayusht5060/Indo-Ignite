@@ -1,0 +1,437 @@
+
+/* =================================
+   PRODUCT PAGE
+================================= */
+
+.product-page {
+  background: #f7f9fc;
+  min-height: 100vh;
+}
+
+.product-content {
+  max-width: 1200px;
+  width: 100%;
+  margin: auto;
+  padding: 60px 24px;
+  box-sizing: border-box;
+}
+
+/* =================================
+   PRODUCT HERO
+================================= */
+
+.product-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 45px;
+  align-items: center;
+  background: white;
+  padding: 45px;
+  border: 1px solid #e5eaf0;
+  border-radius: 18px;
+}
+
+.product-hero-text {
+  min-width: 0;
+}
+
+.section-label {
+  color: #147d75;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.product-hero-text h2 {
+  color: #142b40;
+  font-size: clamp(27px, 3vw, 35px);
+  line-height: 1.25;
+  margin: 16px 0;
+}
+
+.product-hero-text p {
+  color: #68788a;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.product-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 18px;
+  background: #142b40;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: 0.25s;
+}
+
+.product-cta:hover {
+  background: #147d75;
+  transform: translateY(-2px);
+}
+
+/* =================================
+   PCB IMAGE AREA
+================================= */
+
+.product-visual {
+  min-height: 380px;
+  width: 100%;
+  min-width: 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #142b40;
+  border-radius: 15px;
+  padding: 35px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.pcb-image-container {
+  position: relative;
+  width: 100%;
+  max-width: 450px;
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: white;
+  border-radius: 12px;
+  padding: 18px;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.pcb-image {
+  display: block;
+  width: 100%;
+  height: 280px;
+  object-fit: contain;
+  border-radius: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Image fallback */
+
+.pcb-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  color: #147d75;
+  background: #f1f6f8;
+  border-radius: 12px;
+  z-index: 0;
+}
+
+.pcb-fallback span {
+  font-weight: 700;
+  color: #142b40;
+}
+
+.pcb-fallback small {
+  color: #68788a;
+  font-size: 11px;
+}
+
+/* PCB LABELS */
+
+.visual-label {
+  position: absolute;
+  padding: 8px 12px;
+  background: #e2f3f1;
+  color: #147d75;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  z-index: 3;
+  box-shadow: 0 4px 12px #0002;
+}
+
+.label-one {
+  top: 20px;
+  left: 15px;
+}
+
+.label-two {
+  right: 15px;
+  top: 100px;
+}
+
+.label-three {
+  bottom: 20px;
+  left: 25px;
+}
+
+/* =================================
+   SECTION HEADING
+================================= */
+
+.product-section-heading {
+  text-align: center;
+  margin: 75px 0 35px;
+}
+
+.product-section-heading h2,
+.product-specification h2 {
+  color: #142b40;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.product-section-heading p,
+.product-specification > div > p {
+  color: #68788a;
+  line-height: 1.7;
+}
+
+/* =================================
+   PRODUCT FEATURES
+================================= */
+
+.product-features {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.product-feature-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 13px;
+  transition: 0.25s;
+  min-width: 0;
+}
+
+.product-feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px #142b4012;
+}
+
+.feature-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e2f3f1;
+  color: #147d75;
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.product-feature-card h3 {
+  color: #142b40;
+  margin-bottom: 10px;
+  font-size: 17px;
+}
+
+.product-feature-card p {
+  color: #68788a;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+/* =================================
+   SPECIFICATIONS
+================================= */
+
+.product-specification {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 45px;
+  margin-top: 80px;
+  align-items: start;
+}
+
+.specification-table {
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 13px;
+  overflow: hidden;
+}
+
+.specification-row {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 15px;
+  padding: 18px;
+  border-bottom: 1px solid #edf0f4;
+  font-size: 14px;
+}
+
+.specification-row:last-child {
+  border-bottom: none;
+}
+
+.specification-row span {
+  color: #68788a;
+}
+
+.specification-row strong {
+  color: #142b40;
+}
+
+/* =================================
+   BENEFITS
+================================= */
+
+.product-benefits {
+  margin-top: 65px;
+  background: #eaf3f8;
+  padding: 30px;
+  border-radius: 14px;
+}
+
+.benefit-heading {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #147d75;
+  margin-bottom: 25px;
+}
+
+.benefit-heading h2 {
+  color: #142b40;
+  font-size: 23px;
+}
+
+.benefit-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.benefit-list p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #45576a;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.benefit-list svg {
+  color: #147d75;
+  flex-shrink: 0;
+}
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 850px) {
+
+  .product-hero,
+  .product-specification {
+    grid-template-columns: 1fr;
+  }
+
+  .product-hero {
+    gap: 30px;
+  }
+
+  .product-visual {
+    min-height: 350px;
+  }
+
+  .product-features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 550px) {
+
+  .product-content {
+    padding: 35px 16px;
+  }
+
+  .product-hero {
+    padding: 22px;
+    gap: 25px;
+  }
+
+  .product-hero-text h2 {
+    font-size: 27px;
+  }
+
+  .product-visual {
+    min-height: 290px;
+    padding: 28px 15px;
+  }
+
+  .pcb-image-container {
+    min-height: 210px;
+    padding: 12px;
+  }
+
+  .pcb-image {
+    height: 190px;
+  }
+
+  .visual-label {
+    font-size: 9px;
+    padding: 7px 9px;
+  }
+
+  .label-one {
+    top: 10px;
+    left: 8px;
+  }
+
+  .label-two {
+    top: 65px;
+    right: 8px;
+  }
+
+  .label-three {
+    bottom: 10px;
+    left: 12px;
+  }
+
+  .product-features,
+  .benefit-list {
+    grid-template-columns: 1fr;
+  }
+
+  .product-section-heading h2,
+  .product-specification h2 {
+    font-size: 25px;
+  }
+
+  .product-specification {
+    gap: 25px;
+    margin-top: 55px;
+  }
+
+  .specification-row {
+    grid-template-columns: 1fr;
+    gap: 7px;
+  }
+
+  .product-benefits {
+    padding: 22px;
+  }
+
+  .benefit-heading {
+    align-items: flex-start;
+  }
+
+  .benefit-heading h2 {
+    font-size: 19px;
+  }
+}

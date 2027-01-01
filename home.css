@@ -1,0 +1,666 @@
+/* HOME PAGE */
+.home {
+  width: 100%;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.home *,
+.home *::before,
+.home *::after {
+  box-sizing: border-box;
+}
+
+/* HERO SECTION */
+.hero {
+  background: #101D2B;
+  color: white;
+  padding: 100px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  align-items: center;
+  gap: 55px;
+  width: 100%;
+}
+
+.hero-content,
+.hero-visual {
+  min-width: 0;
+}
+
+.eyebrow,
+.section-tag {
+  color: #1689CA;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.eyebrow {
+  color: #54B7EA;
+}
+
+.hero h1 {
+  font-size: clamp(42px, 5vw, 67px);
+  line-height: 1.12;
+  margin: 25px 0;
+  letter-spacing: -2px;
+}
+
+.hero h1 span {
+  display: block;
+  color: #38A9E4;
+}
+
+.hero-content > p {
+  color: #AFC1D0;
+  line-height: 1.9;
+  max-width: 560px;
+  font-size: 16px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 32px;
+}
+
+.btn-primary,
+.btn-outline,
+.btn-white {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 21px;
+  border-radius: 7px;
+  font-weight: 700;
+  font-size: 14px;
+  transition: 0.2s;
+  text-decoration: none;
+}
+
+.btn-primary {
+  background: #1689CA;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: #0874B2;
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  border: 1px solid #71869A;
+  color: white;
+}
+
+.btn-outline:hover {
+  background: #233C51;
+}
+
+.hero-note {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #9EBDCE;
+  font-size: 12px;
+  margin-top: 35px;
+}
+
+/* HERO VISUAL */
+.hero-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 480px;
+  min-width: 0;
+  padding: 45px 30px;
+  isolation: isolate;
+}
+
+.visual-glow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: #1689CA;
+  opacity: 0.17;
+  filter: blur(100px);
+  border-radius: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.machine-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 390px;
+  min-width: 0;
+  padding: 28px;
+  background: linear-gradient(145deg, #1C3B53, #142A3C);
+  border: 1px solid #42617A;
+  border-radius: 20px;
+  box-shadow: 0 30px 80px #0005;
+  text-align: center;
+}
+
+.machine-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  color: #A9C6D8;
+}
+
+.live-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #23B5A5;
+  flex: 0 0 9px;
+}
+
+.machine-icon {
+  margin: 35px auto 20px;
+  color: #43B9EE;
+}
+
+.machine-card h3 {
+  font-size: 21px;
+}
+
+.machine-card > p {
+  font-size: 12px;
+  color: #AFC1D0;
+  margin-top: 8px;
+}
+
+.sensor-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.sensor-mini-grid span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  font-size: 11px;
+  color: #D5E4EF;
+  background: #29465D;
+  padding: 11px;
+  border-radius: 7px;
+}
+
+.sensor-mini-grid svg {
+  width: 16px;
+  flex: 0 0 16px;
+  color: #4DB7E8;
+}
+
+/*
+  FIX: Use unique hero badge selectors instead of generic floating-label /
+  label-two names. Explicit dimensions stop inherited global styles from
+  stretching the second badge into a tall white panel.
+*/
+.hero-visual .hero-floating-label {
+  position: absolute;
+  z-index: 2;
+  display: inline-flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+
+  width: max-content;
+  max-width: 190px;
+  height: auto;
+  min-height: 0;
+  min-width: 0;
+
+  padding: 13px 16px;
+  margin: 0;
+  border: 0;
+  border-radius: 8px;
+
+  background: #fff;
+  color: #18334A;
+  box-shadow: 0 10px 30px #0003;
+
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: nowrap;
+  text-align: left;
+  overflow: visible;
+}
+
+.hero-visual .hero-floating-label svg {
+  display: block;
+  width: 17px;
+  height: 17px;
+  flex: 0 0 17px;
+  color: #1689CA;
+}
+
+.hero-visual .hero-floating-label span {
+  display: inline;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-visual .hero-label-one {
+  top: 20px;
+  left: 0;
+}
+
+.hero-visual .hero-label-two {
+  right: 0;
+  bottom: 20px;
+}
+
+/* INTRO SECTION */
+.intro-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 70px;
+  align-items: center;
+}
+
+.intro-section h2,
+.section-heading h2,
+.academy-content h2,
+.training-content h2 {
+  font-size: clamp(28px, 3.5vw, 42px);
+  line-height: 1.2;
+  margin-top: 15px;
+  color: #18334A;
+  letter-spacing: -1px;
+}
+
+.intro-section > p {
+  color: #718096;
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+/* SENSOR SECTION */
+.sensor-section {
+  background: #EDF3F7;
+  padding: 90px 0;
+}
+
+.section-heading {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 45px;
+}
+
+.section-heading > p {
+  color: #718096;
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+.sensor-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.sensor-card {
+  padding: 28px 22px;
+  background: white;
+  border: 1px solid #E3EAF0;
+  border-radius: 12px;
+  transition: 0.25s;
+  min-width: 0;
+}
+
+.sensor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px #18334A12;
+}
+
+.sensor-icon {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: #E5F4FC;
+  color: #1689CA;
+  border-radius: 10px;
+}
+
+.sensor-card h3 {
+  font-size: 16px;
+  margin: 23px 0 12px;
+}
+
+.sensor-card p,
+.work-step p {
+  color: #718096;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* WORKING SECTION */
+.working-section {
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.working-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.work-step {
+  border-top: 2px solid #1689CA;
+  padding-top: 22px;
+}
+
+.work-step > span {
+  color: #1689CA;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.work-step h3 {
+  margin: 15px 0 10px;
+  font-size: 17px;
+}
+
+/* ACADEMY SECTION */
+.academy-section {
+  background: #101D2B;
+  color: white;
+  padding: 95px 0;
+}
+
+.academy-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 75px;
+}
+
+.academy-visual {
+  min-height: 350px;
+  background: linear-gradient(145deg, #244C69, #142B3F);
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+}
+
+.play-card {
+  text-align: center;
+  padding: 30px;
+}
+
+.play-card > svg {
+  color: #49B9EA;
+}
+
+.play-card h3 {
+  margin-top: 20px;
+  font-size: 23px;
+}
+
+.play-card p {
+  color: #AEC2D2;
+  margin-top: 12px;
+}
+
+.academy-content h2 {
+  color: white;
+}
+
+.academy-content > p,
+.training-content > p {
+  color: #AFC1D0;
+  line-height: 1.9;
+  margin: 20px 0;
+}
+
+.academy-content ul {
+  list-style: none;
+  margin: 25px 0;
+  padding: 0;
+  display: grid;
+  gap: 18px;
+}
+
+.academy-content li {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+}
+
+.academy-content li svg {
+  color: #49B9EA;
+  flex-shrink: 0;
+}
+
+/* TRAINING SECTION */
+.training-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  align-items: center;
+  gap: 70px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.training-content > p {
+  color: #718096;
+}
+
+.training-points {
+  display: grid;
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.training-points span {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.training-points svg {
+  color: #1689CA;
+  flex-shrink: 0;
+}
+
+.training-card {
+  background: #EAF3F8;
+  padding: 40px;
+  border-radius: 16px;
+  color: #18334A;
+  text-align: center;
+  min-width: 0;
+}
+
+.training-card > svg {
+  color: #1689CA;
+  margin: 0 auto 20px;
+}
+
+.training-card > p {
+  color: #718096;
+  margin-top: 10px;
+}
+
+.certificate-preview {
+  background: white;
+  padding: 18px;
+  border-radius: 9px;
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  text-align: left;
+}
+
+.certificate-preview svg {
+  color: #1689CA;
+  flex-shrink: 0;
+}
+
+.certificate-preview small {
+  display: block;
+  margin-top: 5px;
+  color: #718096;
+}
+
+/* CUSTOM CTA */
+.custom-cta {
+  background: #1689CA;
+  color: white;
+  text-align: center;
+  padding: 85px 20px;
+}
+
+.custom-cta h2 {
+  font-size: clamp(28px, 4vw, 42px);
+  margin: 20px 0;
+}
+
+.custom-cta p {
+  color: #D7EEFC;
+  margin-bottom: 28px;
+  line-height: 1.8;
+}
+
+.custom-cta > .container > span {
+  letter-spacing: 2px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.btn-white {
+  background: white;
+  color: #1689CA;
+}
+
+/* TABLET */
+@media (max-width: 900px) {
+  .hero-grid,
+  .academy-grid,
+  .training-section {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-grid {
+    gap: 30px;
+  }
+
+  .hero-visual {
+    min-height: 450px;
+    max-width: 550px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .sensor-grid,
+  .working-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .intro-section {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .academy-grid,
+  .training-section {
+    gap: 40px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 550px) {
+  .hero {
+    padding: 65px 0;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero-visual {
+    min-height: 410px;
+    padding: 45px 10px;
+  }
+
+  .machine-card {
+    padding: 22px 17px;
+  }
+
+  .hero-visual .hero-floating-label {
+    max-width: 170px;
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+
+  .hero-visual .hero-label-one {
+    top: 5px;
+    left: 0;
+  }
+
+  .hero-visual .hero-label-two {
+    right: 0;
+    bottom: 5px;
+  }
+
+  .sensor-grid,
+  .working-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .intro-section,
+  .working-section,
+  .training-section {
+    padding-top: 65px;
+    padding-bottom: 65px;
+  }
+
+  .sensor-section {
+    padding: 65px 0;
+  }
+
+  .academy-section {
+    padding: 65px 0;
+  }
+
+  .training-card {
+    padding: 28px 20px;
+  }
+
+  .custom-cta {
+    padding: 65px 20px;
+  }
+}

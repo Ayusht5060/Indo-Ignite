@@ -1,0 +1,208 @@
+
+.installation-page {
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+.installation-content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 60px 24px;
+}
+
+.installation-video {
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 55px;
+}
+
+.video-placeholder {
+  min-height: 330px;
+  background: #142b40;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 30px;
+}
+
+.video-placeholder > svg {
+  color: #64c7b8;
+  margin-bottom: 18px;
+}
+
+.video-placeholder p {
+  color: #b8c9d8;
+  margin: 10px 0 20px;
+}
+
+.video-placeholder span {
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #64c7b8;
+  border: 1px solid #64c7b8;
+  border-radius: 20px;
+  padding: 8px 15px;
+}
+
+.video-caption {
+  padding: 22px 25px;
+}
+
+.video-caption h3 {
+  color: #142b40;
+}
+
+.video-caption p {
+  color: #68788a;
+  margin-top: 7px;
+}
+
+.guide-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-label {
+  color: #147d75;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.guide-heading h2 {
+  color: #142b40;
+  font-size: 28px;
+  margin-top: 10px;
+}
+
+.progress-number {
+  color: #147d75;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: #e2e8ef;
+  border-radius: 20px;
+  margin-top: 25px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #147d75;
+  border-radius: 20px;
+  transition: width 0.3s ease;
+}
+
+.progress-caption {
+  color: #68788a;
+  font-size: 13px;
+  margin-top: 10px;
+}
+
+.installation-steps {
+  margin-top: 30px;
+}
+
+.installation-step {
+  display: flex;
+  gap: 22px;
+  padding: 25px;
+  margin-bottom: 15px;
+  background: white;
+  border: 1px solid #e5eaf0;
+  border-radius: 13px;
+}
+
+.step-icon {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e2f3f1;
+  color: #147d75;
+  border-radius: 12px;
+}
+
+.step-count {
+  font-size: 11px;
+  font-weight: 700;
+  color: #147d75;
+  letter-spacing: 1px;
+}
+
+.step-content h3 {
+  color: #142b40;
+  margin: 7px 0;
+}
+
+.step-content p {
+  color: #68788a;
+  line-height: 1.6;
+}
+
+.step-button,
+.completed-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 15px;
+  padding: 9px 13px;
+  border: 1px solid #dce5eb;
+  background: white;
+  color: #526477;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.completed-button {
+  color: #147d75;
+  background: #e8f5f2;
+  border-color: #cce8e2;
+}
+
+.installation-warning {
+  display: flex;
+  gap: 18px;
+  padding: 25px;
+  margin-top: 35px;
+  border-radius: 13px;
+  background: #fff5e8;
+  color: #80551d;
+}
+
+.installation-warning svg {
+  flex-shrink: 0;
+}
+
+.installation-warning p {
+  margin-top: 8px;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+@media (max-width: 650px) {
+  .installation-step {
+    padding: 18px;
+    gap: 13px;
+  }
+
+  .video-placeholder {
+    min-height: 250px;
+  }
+
+  .guide-heading h2 {
+    font-size: 22px;
+  }
+}
